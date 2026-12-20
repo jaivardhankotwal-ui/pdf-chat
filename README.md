@@ -20,7 +20,7 @@ Ask questions about any text-based PDF and get grounded answers with source page
 1. **Clone the repository and enter the project directory:**
 
    ```bash
-   git clone https://github.com/<your-username>/pdf-chat.git
+   git clone https://github.com/jaivardhankotwal-ui/pdf-chat.git
    cd pdf-chat
    ```
 
